@@ -1,0 +1,310 @@
+
+/* =====================================================
+   VVK AI GYM COACH — PREMIUM FITNESS UI
+   Theme: Midnight Black + Electric Lime
+===================================================== */
+
+/* ---------- ROOT THEME ---------- */
+
+:root {
+    --bg-main: #090D0B;
+    --bg-sidebar: #101612;
+    --bg-card: #151D18;
+    --bg-input: #1B251E;
+    --accent: #B7F34A;
+    --accent-hover: #C9FF65;
+    --text-primary: #F4F7F2;
+    --text-secondary: #9BA99D;
+    --border: rgba(255,255,255,0.09);
+    --radius: 14px;
+}
+
+/* ---------- MAIN APP ---------- */
+
+.stApp {
+    background: var(--bg-main);
+    color: var(--text-primary);
+    font-family: 'AdobeClean', sans-serif;
+}
+
+html, body, [class*="st-"] {
+    font-family: 'AdobeClean', sans-serif;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+
+.block-container {
+    max-width: 1100px !important;
+    padding: 3rem 2.5rem 4rem !important;
+}
+
+/* ---------- SIDEBAR ---------- */
+
+[data-testid="stSidebar"] {
+    background: var(--bg-sidebar);
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] > div {
+    padding-top: 2rem;
+}
+
+[data-testid="stSidebar"] h1 {
+    color: var(--accent);
+    font-size: 1.65rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+[data-testid="stSidebar"] p {
+    color: var(--text-secondary);
+}
+
+/* ---------- HEADINGS ---------- */
+
+h1, h2, h3, h4 {
+    color: var(--text-primary) !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.6px;
+}
+
+h1 {
+    font-size: 2.5rem !important;
+}
+
+h2 {
+    font-size: 1.8rem !important;
+}
+
+h3 {
+    font-size: 1.3rem !important;
+}
+
+p, li, label {
+    color: var(--text-primary);
+}
+
+/* ---------- BUTTONS ---------- */
+
+.stButton > button,
+.stDownloadButton > button {
+    background: var(--accent) !important;
+    color: #10170C !important;
+    border: 1px solid var(--accent) !important;
+    border-radius: 10px !important;
+    min-height: 44px;
+    font-weight: 750 !important;
+    font-size: 15px !important;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: var(--accent-hover) !important;
+    border-color: var(--accent-hover) !important;
+    color: #10170C !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(183,243,74,0.18);
+}
+
+.stButton > button:focus,
+.stDownloadButton > button:focus {
+    box-shadow: 0 0 0 2px rgba(183,243,74,0.3) !important;
+}
+
+/* ---------- INPUT FIELDS ---------- */
+
+.stTextInput input,
+.stNumberInput input,
+.stTextArea textarea {
+    background: var(--bg-input) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 10px !important;
+    min-height: 42px;
+}
+
+.stTextInput input:focus,
+.stNumberInput input:focus,
+.stTextArea textarea:focus {
+    border-color: var(--accent) !important;
+    box-shadow: 0 0 0 1px var(--accent) !important;
+}
+
+/* ---------- SELECT BOX ---------- */
+
+[data-baseweb="select"] > div {
+    background: var(--bg-input) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 10px !important;
+}
+
+[data-baseweb="popover"],
+[data-baseweb="menu"] {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border) !important;
+}
+
+[data-baseweb="menu"] li {
+    color: var(--text-primary) !important;
+}
+
+[data-baseweb="menu"] li:hover {
+    background: #263327 !important;
+}
+
+/* ---------- METRIC CARDS ---------- */
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        145deg,
+        #19231C,
+        #111813
+    );
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px !important;
+    transition: all 0.2s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: rgba(183,243,74,0.45);
+    transform: translateY(-2px);
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--text-secondary) !important;
+    font-size: 14px !important;
+    font-weight: 600;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--accent) !important;
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+}
+
+[data-testid="stMetricDelta"] {
+    font-size: 13px;
+}
+
+/* ---------- PROGRESS BAR ---------- */
+
+.stProgress > div > div > div {
+    background: var(--accent) !important;
+}
+
+.stProgress > div > div {
+    background: #273129 !important;
+    border-radius: 20px;
+}
+
+/* ---------- ALERTS ---------- */
+
+[data-testid="stAlert"] {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 12px !important;
+    color: var(--text-primary) !important;
+}
+
+/* ---------- DIVIDERS ---------- */
+
+hr {
+    border-color: var(--border) !important;
+    margin: 1.5rem 0 !important;
+}
+
+/* ---------- EXPANDERS ---------- */
+
+[data-testid="stExpander"] {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px !important;
+}
+
+/* ---------- CAMERA / VIDEO ---------- */
+
+[data-testid="stCameraInput"],
+.stVideo,
+video {
+    border-radius: 14px !important;
+    overflow: hidden;
+}
+
+video {
+    width: 100%;
+    object-fit: cover;
+}
+
+/* ---------- TABLES ---------- */
+
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* ---------- CHECKBOX / RADIO ---------- */
+
+.stCheckbox label,
+.stRadio label {
+    color: var(--text-primary) !important;
+}
+
+/* ---------- CAPTIONS ---------- */
+
+.stCaption,
+[data-testid="stCaptionContainer"] {
+    color: var(--text-secondary) !important;
+}
+
+/* ---------- CUSTOM SCROLLBAR ---------- */
+
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #354337;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+@media (max-width: 768px) {
+    .block-container {
+        padding: 1.5rem 1rem 3rem !important;
+    }
+
+    h1 {
+        font-size: 1.9rem !important;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 1.5rem !important;
+    }
+}
+
+/* ---------- SELECTION ---------- */
+
+::selection {
+    background: var(--accent);
+    color: #10170C;
+}
